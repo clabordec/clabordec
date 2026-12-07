@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Engineer with 9+ years of enterprise technology experience**, specializing in scalable data pipelines, cloud-based data solutions, distributed data processing, and workflow automation.
+I'm a **Data Engineer with 7+ years of enterprise technology experience**, specializing in scalable data pipelines, cloud-based data solutions, distributed data processing, and workflow automation.
 
 My expertise lies in designing and maintaining reliable data systems that transform raw, structured, and semi-structured datasets into high-quality, analytics-ready data.
 
