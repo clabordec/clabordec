@@ -1,13 +1,19 @@
 <div align="center">
 
-# 👋 Hi, I'm Chaanyah Laborde
+# Hi, I'm Chaanyah Laborde 👋
 
-### 🛠️ Systems Engineer • ☁️ Cloud Engineer • ⚙️ Infrastructure Engineer • 🔧 Operations Engineer
+### Data Engineer | Cloud Data Platforms | Big Data | ETL/ELT
 
-**Linux Administration | AWS | Azure | Ansible | Kubernetes | Docker | Python | Infrastructure Automation**
+**Building scalable data pipelines that transform complex data into reliable, actionable insights.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaanyah_Laborde-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/claborde/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:chaanyahlaborde@gmail.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claborde/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaanyahlaborde@gmail.com)
 
 </div>
 
@@ -15,448 +21,354 @@
 
 ## 👨‍💻 About Me
 
-I'm an infrastructure and operations professional with **8+ years of enterprise IT experience** supporting **Linux, Windows, cloud, virtualization, networking, and production environments**.
+I'm a **Data Engineer with 9+ years of enterprise technology experience**, specializing in scalable data pipelines, cloud-based data solutions, distributed data processing, and workflow automation.
 
-My focus is building and operating infrastructure that is:
+My expertise lies in designing and maintaining reliable data systems that transform raw, structured, and semi-structured datasets into high-quality, analytics-ready data.
 
-```text
-Reliable  •  Automated  •  Secure  •  Observable  •  Scalable
-```
+I work across the entire data engineering lifecycle, from ingestion and transformation to storage, orchestration, monitoring, and downstream analytics.
 
-I specialize in **Red Hat Enterprise Linux**, cloud infrastructure, infrastructure automation, production operations, and troubleshooting.
+My engineering approach prioritizes:
 
-My experience spans **AWS EC2, IAM, Azure, RHEL, Ansible, Kubernetes, Docker, VMware, Hyper-V, Prometheus, Python, PowerShell, networking, security hardening, CI/CD, and disaster recovery**.
+- **Scalability** — Building pipelines that accommodate growing data volumes.
+- **Reliability** — Ensuring consistent and dependable data delivery.
+- **Data Quality** — Maintaining accurate, complete, and trustworthy datasets.
+- **Automation** — Reducing manual intervention through repeatable workflows.
+- **Performance** — Optimizing processing efficiency and query execution.
+- **Cost Efficiency** — Maximizing cloud infrastructure utilization.
 
-What differentiates my approach is a strong **operations mindset**.
-
-I don't just think about whether infrastructure can be deployed.
-
-I think about whether it can be **monitored, secured, recovered, automated, scaled, and supported in production.**
-
----
-
-# 🧰 Infrastructure Engineering Stack
-
-### 🐧 Linux & Operating Systems
-
-![Red Hat](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge\&logo=redhat\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)
-
-`RHEL 8/9` • `Linux Administration` • `SELinux` • `SSH` • `IPTables` • `LVM` • `System Hardening`
+My goal is to build data platforms that don't just process information, but enable organizations to make better, data-driven decisions.
 
 ---
 
-### ☁️ Cloud Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-
-`EC2` • `IAM` • `Azure VMs` • `Microsoft Entra ID` • `Azure Site Recovery` • `Cloud Security` • `Cloud Operations`
-
----
-
-### ⚙️ Automation & Configuration Management
-
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge\&logo=ansible\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge\&logo=powershell\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-
-`Ansible Playbooks` • `Python Automation` • `PowerShell` • `Git` • `CI/CD`
-
----
-
-### 📦 Containers & Orchestration
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
-
-`Docker` • `Multi-Stage Builds` • `Kubernetes Pods` • `Nodes` • `Workloads` • `Container Operations`
-
----
-
-### 📊 Monitoring & Operations
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)
-
-`Prometheus` • `Log Analysis` • `Incident Response` • `Root Cause Analysis` • `Production Troubleshooting`
-
----
-
-### 🖥️ Virtualization
-
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge\&logo=vmware\&logoColor=white)
-
-`VMware vSphere` • `ESXi` • `DRS` • `Hyper-V` • `VM Administration` • `Resource Optimization`
-
----
-
-### 🌐 Networking & Security
-
-`DNS` • `TCP/IP` • `LAN/WAN` • `Routing` • `Firewalls` • `IPTables` • `SSH` • `SELinux` • `IAM` • `GPO`
-
----
-
-# 🚀 What I Do
-
-```text
-                 ┌──────────────────────┐
-                 │   Cloud Platforms    │
-                 │    AWS  •  Azure     │
-                 └──────────┬───────────┘
-                            │
-                            ▼
-                 ┌──────────────────────┐
-                 │ Linux Infrastructure │
-                 │    RHEL 8 / RHEL 9   │
-                 └──────────┬───────────┘
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-             ▼              ▼              ▼
-      ┌────────────┐ ┌────────────┐ ┌────────────┐
-      │  Ansible   │ │   Docker   │ │ Kubernetes │
-      │ Automation │ │ Containers │ │Orchestration│
-      └─────┬──────┘ └──────┬─────┘ └─────┬──────┘
-            │               │              │
-            └───────────────┼──────────────┘
-                            ▼
-                 ┌──────────────────────┐
-                 │ Monitoring & Ops     │
-                 │ Prometheus • Python  │
-                 └──────────┬───────────┘
-                            │
-                            ▼
-                 ┌──────────────────────┐
-                 │ Reliable Production  │
-                 │    Infrastructure    │
-                 └──────────────────────┘
-```
-
----
-
-# ⚡ Infrastructure Engineering Highlights
-
-### 🐧 Linux Automation
-
-Designed **Ansible playbooks** to automate Linux provisioning and configuration across cloud environments, reducing manual server build effort and configuration errors.
-
-### ☁️ AWS Infrastructure
-
-Administered **AWS EC2 infrastructure supporting RHEL 9 and Windows Server 2022 workloads**, helping maintain availability of critical applications while reducing reliance on physical infrastructure.
-
-### 🔐 AWS IAM & Security
-
-Managed **IAM roles, policies, and permission boundaries** using least-privilege principles to protect AWS resources from unauthorized access.
-
-### 🐍 Operations Automation
-
-Developed **Python-based log parsing automation** to identify recurring system errors and reduce troubleshooting time during production incidents.
-
-### 📦 Container Engineering
-
-Created optimized **multi-stage Docker builds** to reduce image size and build time, improving deployment efficiency and lowering storage usage.
-
-### ☸️ Kubernetes Operations
-
-Monitored **Kubernetes pods, nodes, and workloads with Prometheus** to identify resource issues before they developed into application outages.
-
-### 🔄 Infrastructure CI/CD
-
-Used **Git branching, pull requests, and CI/CD workflows** to control infrastructure changes, improve traceability, and reduce unreviewed production updates.
-
----
-
-# 🔥 Linux Is at the Core of What I Do
-
-I work with Linux as an **infrastructure platform**, not simply as a command-line environment.
-
-My experience includes:
-
-```bash
-# Linux Administration
-RHEL 8 / RHEL 9
-SSH administration
-Users, groups & permissions
-System troubleshooting
-Log analysis
-
-# Security
-SELinux
-IPTables
-Firewall rules
-SSH restrictions
-Least-privilege access
-System hardening
-
-# Storage
-Physical volumes
-Volume groups
-LVM capacity expansion
-
-# Networking
-DNS
-TCP/IP
-Routing
-LAN/WAN
-Firewall troubleshooting
-
-# Automation
-Ansible
-Python
-Git
-CI/CD
-```
-
-I've hardened **RHEL 8 systems using SSH restrictions, SELinux, firewall controls, and secure permissions**, while also managing storage expansion through Linux volume management.
-
----
-
-# ☁️ Cloud & Infrastructure Operations
-
-My cloud experience goes beyond deploying virtual machines.
-
-I work across the infrastructure lifecycle:
-
-```text
-Provision
-    ↓
-Configure
-    ↓
-Secure
-    ↓
-Automate
-    ↓
-Monitor
-    ↓
-Troubleshoot
-    ↓
-Optimize
-    ↓
-Recover
-```
-
-### AWS
-
-* EC2 administration
-* RHEL and Windows cloud workloads
-* IAM roles and policies
-* Permission boundaries
-* Least-privilege access
-* Infrastructure operations
-
-### Microsoft Azure
-
-* Azure virtual machines
-* Microsoft Entra ID integration
-* VM right-sizing
-* Cloud cost optimization
-* Azure Site Recovery
-* Disaster recovery planning
-
----
-
-# 🏢 Enterprise Infrastructure Experience
-
-My background spans multiple layers of enterprise infrastructure.
-
-### Current Focus — Systems & Cloud Infrastructure
-
-```text
-AWS EC2
-   │
-   ├── RHEL 9
-   ├── Windows Server 2022
-   │
-   ├── Ansible Automation
-   ├── IAM Security
-   ├── Docker
-   ├── Kubernetes
-   ├── Prometheus
-   └── CI/CD
-```
-
-### Virtualization & Hybrid Infrastructure
-
-I've administered critical workloads across:
-
-```text
-VMware vSphere / ESXi
-        │
-        ├── Virtual Machines
-        ├── DRS
-        └── Resource Optimization
-
-Microsoft Hyper-V
-        │
-        └── Enterprise Workloads
-
-Microsoft Azure
-        │
-        ├── Virtual Machines
-        ├── Entra ID
-        └── Site Recovery
-```
-
-This experience gives me perspective across **traditional infrastructure, virtualization, hybrid environments, and cloud-native operations**.
-
----
-
-# 🛡️ Infrastructure Reliability & Security
-
-For me, infrastructure engineering isn't finished when a server comes online.
-
-A production system should also be:
-
-* 🔒 **Secured** — least privilege, hardened access, firewall controls
-* 📊 **Observable** — metrics, logs, monitoring, actionable signals
-* 🔄 **Recoverable** — backups, recovery procedures, disaster recovery
-* ⚙️ **Automated** — repeatable provisioning and configuration
-* 📦 **Consistent** — controlled builds and deployment workflows
-* 📈 **Scalable** — infrastructure that can adapt to workload demand
-* 🔍 **Troubleshootable** — engineers can quickly identify why something failed
-
----
-
-# 🎓 Certifications
-
-### 🐧 Red Hat
-
-![RHCSA](https://img.shields.io/badge/Red_Hat-RHCSA-EE0000?style=for-the-badge\&logo=redhat\&logoColor=white)
-![RHCE](https://img.shields.io/badge/Red_Hat-RHCE-EE0000?style=for-the-badge\&logo=redhat\&logoColor=white)
-
-**Red Hat Certified System Administrator (RHCSA)**
-**Red Hat Certified Engineer (RHCE)**
-
-### ☁️ Amazon Web Services
-
-![AWS](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-SysOps_Administrator_Associate-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)
-
-**AWS Certified Solutions Architect – Associate**
-**AWS Certified SysOps Administrator – Associate**
-
-### 🔐 CompTIA
-
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=for-the-badge)
-![Network+](https://img.shields.io/badge/CompTIA-Network%2B-EA1D2C?style=for-the-badge)
-![A+](https://img.shields.io/badge/CompTIA-A%2B-EA1D2C?style=for-the-badge)
-
-**CompTIA Security+** • **CompTIA Network+** • **CompTIA A+**
-
----
-
-# 🏗️ Featured Infrastructure Projects
-
-## 🐧 Linux Infrastructure Automation Lab
-
-> **RHEL • Ansible • AWS • Bash • Python**
-
-Built a Linux infrastructure environment focused on repeatable server provisioning, configuration management, security, and operational automation.
-
-**Engineering Focus**
-
-* Automated RHEL configuration using Ansible
-* Implemented Linux security controls
-* Automated repetitive administrative operations
-* Managed Linux networking and storage
-* Designed repeatable server configurations
-
-**Goal:** Demonstrate production-oriented Linux administration and infrastructure automation.
-
----
-
-## ☁️ AWS Cloud Operations Lab
-
-> **AWS EC2 • IAM • RHEL • Monitoring • Automation**
-
-Designed an AWS environment demonstrating cloud infrastructure administration and operational best practices.
-
-**Engineering Focus**
-
-* Provisioned EC2 workloads
-* Implemented IAM access controls
-* Applied least-privilege permissions
-* Automated Linux configuration
-* Monitored infrastructure health
-* Practiced production troubleshooting
-
-**Goal:** Demonstrate the complete lifecycle of operating Linux workloads in AWS.
-
----
-
-## ☸️ Container Operations & Monitoring Lab
-
-> **Docker • Kubernetes • Prometheus • Linux**
-
-Built a containerized infrastructure environment focused on application deployment, orchestration, and observability.
-
-**Engineering Focus**
-
-* Built optimized Docker images
-* Deployed containerized workloads
-* Managed Kubernetes resources
-* Monitored pods and nodes
-* Used Prometheus for infrastructure visibility
-* Investigated resource and application failures
-
-**Goal:** Demonstrate practical container operations rather than deployment alone.
-
----
-
-# 🎯 Currently Building
-
-I'm continuing to expand my infrastructure engineering portfolio around:
-
-`Advanced RHEL Administration`
-`Ansible Automation`
-`AWS Infrastructure`
-`Infrastructure as Code`
-`Kubernetes Operations`
-`Docker`
-`Linux Security & Hardening`
-`Prometheus / Observability`
-`CI/CD`
-`Cloud Networking`
-`High Availability`
-`Disaster Recovery`
-
----
-
-# 💡 My Engineering Philosophy
-
-> ### "Infrastructure should be repeatable enough to automate, observable enough to troubleshoot, and resilient enough to recover."
-
-Production infrastructure inevitably encounters failures.
-
-The difference is whether the environment gives engineers the **automation, visibility, security controls, and recovery mechanisms** needed to respond effectively.
-
-That's the mindset I bring to Linux, cloud, and infrastructure engineering.
-
----
-
-# 🤝 Let's Connect
-
-I'm interested in opportunities involving:
-
-**🐧 Linux Engineering**
-**⚙️ Infrastructure Engineering**
-**🔧 Operations Engineering**
-**☁️ Cloud Engineering**
-**🚀 DevOps / Platform Infrastructure**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/claborde/)
-[![Email](https://img.shields.io/badge/Email-chaanyahlaborde%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:chaanyahlaborde@gmail.com)
-
----
+## ⚡ Engineering Impact
 
 <div align="center">
 
-### 🐧 Linux at the core. ☁️ Cloud at scale. ⚙️ Automation by default.
-
-**Building infrastructure that is reliable, secure, observable, and ready for production.**
-
-⭐ Explore my repositories below to see what I'm building.
+| Engineering Metric | Professional Impact |
+|:---|:---:|
+| Scalable ETL Pipelines | **15+** |
+| Daily Records Processed | **500K+** |
+| Pipeline Reliability | **99.5%** |
+| Query Performance Improvement | **35%** |
+| Cloud Storage Cost Reduction | **20%** |
+| Deployment Time Reduction | **60%** |
+| Enterprise Dashboards Supported | **10+** |
 
 </div>
+
+These results reflect my professional experience designing, optimizing, and maintaining enterprise data solutions.
+
+---
+
+## 🧰 Technical Arsenal
+
+### Programming & Data Processing
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+
+`Data Transformation` • `Distributed Processing` • `Batch Processing` • `Stream Processing` • `Query Optimization`
+
+### Cloud Data Engineering
+
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+
+`Amazon S3` • `AWS Glue` • `Amazon Redshift` • `AWS Lambda` • `AWS SNS` • `AWS SQS` • `AWS CDK`
+
+### Databases & Data Warehousing
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge)
+
+`Relational Databases` • `Data Warehousing` • `Data Modeling` • `Stored Procedures` • `Performance Tuning`
+
+### Workflow Orchestration & Automation
+
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+
+`Workflow Scheduling` • `ETL/ELT Automation` • `CI/CD` • `Serverless Processing` • `Event-Driven Architecture`
+
+### Data Architecture
+
+`Data Lakes` • `Data Warehouses` • `Lakehouse Architecture` • `Data Marts` • `Data Integration` • `Data Modeling` • `Data Quality`
+
+---
+
+## 🏗️ Data Engineering Architecture
+
+My engineering focus spans the complete data lifecycle, from source systems to business intelligence.
+
+```mermaid
+flowchart TD
+    A[Data Sources] --> B[Data Ingestion]
+    B --> C[Amazon S3 Data Lake]
+    C --> D[AWS Glue and Apache Spark]
+    D --> E[Data Transformation]
+    E --> F{Data Quality Validation}
+    F -->|Passed| G[Data Warehouse]
+    F -->|Failed| H[Error Handling and Monitoring]
+    G --> I[Redshift or Snowflake]
+    I --> J[Business Intelligence]
+    J --> K[Data-Driven Decisions]
+    L[Apache Airflow] -. Orchestration .-> B
+    L -. Orchestration .-> D
+    L -. Orchestration .-> G
+```
+
+### From Raw Data to Business Value
+
+| Engineering Layer | Responsibilities |
+|---|---|
+| Ingestion | Collect data from multiple source systems |
+| Storage | Organize structured and semi-structured datasets |
+| Processing | Transform data using Python, SQL, and Spark |
+| Validation | Ensure data accuracy, integrity, and completeness |
+| Orchestration | Automate and coordinate pipeline execution |
+| Warehousing | Deliver optimized, analytics-ready datasets |
+| Monitoring | Detect failures and maintain pipeline reliability |
+| Analytics | Enable reporting and business intelligence |
+
+*Illustrative architecture representing my engineering focus and technical capabilities.*
+
+---
+
+## 🚀 Featured Data Engineering Projects
+
+### 01 — Automated ETL Pipeline
+
+> Apache Airflow • AWS Lambda • Amazon S3
+
+Engineered a scalable ETL pipeline to automate data ingestion, transformation, and workflow orchestration for downstream analytics.
+
+**Conceptual Architecture**
+
+```mermaid
+flowchart LR
+    A[Source Data] --> B[Amazon S3]
+    B --> C[AWS Lambda]
+    C --> D[Data Transformation]
+    D --> E[Processed Data]
+    E --> F[Downstream Analytics]
+    G[Apache Airflow] -. Orchestration .-> C
+```
+
+**Engineering Focus**
+
+- Automated data ingestion and transformation workflows.
+- Serverless data processing using AWS Lambda.
+- Cloud-based data storage using Amazon S3.
+- Workflow orchestration with Apache Airflow.
+- Repeatable data processing for downstream analytics.
+- Scalable and maintainable pipeline architecture.
+
+**Project Impact:** Streamlines data processing and reduces manual workflow execution through automated orchestration.
+
+---
+
+### 02 — Event-Driven Data Pipeline
+
+> AWS SNS • AWS SQS • AWS Lambda
+
+Architected a serverless, event-driven data pipeline designed to support asynchronous processing, fault tolerance, and reliable message delivery.
+
+**Conceptual Architecture**
+
+```mermaid
+flowchart LR
+    A[Data Event] --> B[Amazon SNS]
+    B --> C[Amazon SQS]
+    C --> D[AWS Lambda]
+    D --> E[Data Processing]
+    E --> F[Downstream Systems]
+```
+
+**Engineering Focus**
+
+- Event-driven data ingestion.
+- Asynchronous message processing.
+- Decoupled cloud architecture.
+- Serverless compute.
+- Reliable message delivery.
+- Fault-tolerant data processing.
+- Scalable event-based workflows.
+
+**Project Impact:** Enables reliable, asynchronous data processing through loosely coupled serverless components.
+
+---
+
+## ☁️ Cloud Data Engineering
+
+I design and support cloud-based data solutions with an emphasis on scalability, performance, automation, and operational efficiency.
+
+| AWS Service | Engineering Application |
+|---|---|
+| Amazon S3 | Data lake storage and dataset management |
+| AWS Glue | Scalable ETL and data transformation |
+| Amazon Redshift | Cloud data warehousing |
+| AWS Lambda | Serverless data processing |
+| Amazon SNS | Event notifications and message distribution |
+| Amazon SQS | Asynchronous message queuing |
+| AWS CDK | Infrastructure automation |
+
+### Cloud Engineering Highlights
+
+- Designed and maintained scalable ETL pipelines using AWS Glue, Python, and PySpark.
+- Optimized Amazon S3 data lakes, reducing storage costs by **20%**.
+- Designed data lake and warehouse solutions supporting **10+ enterprise reporting dashboards**.
+- Automated CI/CD workflows, reducing deployment times by **60%**.
+- Maintained **99.5% pipeline reliability** through automated validation and monitoring.
+
+---
+
+## ⚡ Big Data & Distributed Processing
+
+I work with distributed data processing technologies to transform large volumes of structured and semi-structured data efficiently.
+
+```text
+                Source Datasets
+                       │
+                       ▼
+               Apache Spark
+                       │
+         ┌─────────────┼─────────────┐
+         │             │             │
+         ▼             ▼             ▼
+      Worker 1      Worker 2      Worker 3
+         │             │             │
+         └─────────────┼─────────────┘
+                       ▼
+              Transformed Data
+                       │
+                       ▼
+              Analytics Platform
+```
+
+### Engineering Capabilities
+
+- Distributed data transformations using PySpark.
+- Large-scale batch processing.
+- Structured and semi-structured data processing.
+- Data aggregation and transformation.
+- Performance optimization.
+- Processing bottleneck investigation.
+- Scalable ETL architecture.
+
+**Professional Impact:** Processed **500K+ records daily** using Apache Spark to support enterprise data processing requirements.
+
+---
+
+## 🗄️ Data Warehousing & Architecture
+
+I focus on designing data solutions that make information accessible, organized, and optimized for downstream consumption.
+
+### Architecture Domains
+
+| Domain | Engineering Focus |
+|---|---|
+| Data Lakes | Scalable storage for raw and processed datasets |
+| Data Warehouses | Structured data optimized for analytics |
+| Lakehouse | Unified data storage and analytical processing |
+| Data Modeling | Organized and consistent data relationships |
+| Data Marts | Subject-specific analytical datasets |
+| Data Integration | Combining data from multiple source systems |
+
+### SQL & Database Engineering
+
+- Advanced SQL queries.
+- Stored procedure optimization.
+- Query performance tuning.
+- Data transformation and aggregation.
+- Database inconsistency investigation.
+- Data validation and reconciliation.
+- Relational database management.
+
+**Professional Impact:** Improved query execution times by **35%** through SQL query and stored procedure optimization.
+
+---
+
+## 🛡️ Data Quality & Pipeline Reliability
+
+A data pipeline is only valuable when its output can be trusted.
+
+My approach emphasizes proactive validation, monitoring, and production failure investigation.
+
+```mermaid
+flowchart TD
+    A[Incoming Data] --> B[Data Validation]
+    B --> C[Completeness Checks]
+    C --> D[Schema Validation]
+    D --> E[Consistency Checks]
+    E --> F{Quality Gate}
+    F -->|Passed| G[Trusted Dataset]
+    F -->|Failed| H[Failure Investigation]
+    H --> I[Root Cause Analysis]
+    I --> J[Remediation]
+    J --> B
+```
+
+### Data Reliability Principles
+
+- Data accuracy and integrity.
+- Automated validation.
+- Pipeline health monitoring.
+- Failure detection and investigation.
+- Root cause analysis.
+- Performance bottleneck identification.
+- Controlled pipeline recovery.
+- Consistent downstream data delivery.
+
+**Professional Impact:** Maintained **99.5% pipeline reliability** through automated data validation and monitoring mechanisms.
+
+---
+
+## 🔄 Data Engineering Lifecycle
+
+```text
+01. Extract       → Collect source data
+02. Ingest        → Deliver data to storage
+03. Transform     → Clean and standardize datasets
+04. Validate      → Ensure accuracy and integrity
+05. Load          → Populate analytical platforms
+06. Orchestrate   → Automate workflow execution
+07. Monitor       → Track pipeline health
+08. Optimize      → Improve performance and efficiency
+09. Deliver       → Enable actionable business insights
+```
+
+Every stage contributes to building reliable, scalable, and maintainable data systems.
+
+---
+
+## 📊 Professional Experience
+
+### Data Engineer | Quikrete
+
+**August 2021 – Present**
+
+- Designed and maintained 15+ scalable ETL pipelines.
+- Developed data processing workflows using Python, PySpark, and AWS Glue.
+- Optimized cloud data lakes and warehouse solutions.
+- Improved SQL query and stored procedure performance.
+- Processed 500K+ records daily using Apache Spark.
+- Automated deployment workflows through CI/CD.
+- Implemented data validation and monitoring mechanisms.
+- Resolved production pipeline failures and performance bottlenecks.
+- Collaborated with cross-functional teams to deliver business-driven data solutions.
+
+### Software Support Engineer | KNAPP North America
+
+**June 2019 – August 2021**
+
+- Analyzed 500+ daily log entries using Python.
+- Executed complex SQL queries to investigate data inconsistencies and failed transactions.
+- Automated 10+ recurring troubleshooting tasks.
+- Reduced recurring system failures by 20% through root cause analysis.
+- Collaborated with engineering teams to improve operational reliability.
+
+### Systems Analyst | Carter
