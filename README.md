@@ -74,7 +74,6 @@ These results reflect my professional experience designing, optimizing, and main
 ### Cloud Data Engineering
 
 ![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
 `Amazon S3` • `AWS Glue` • `Amazon Redshift` • `AWS Lambda` • `AWS SNS` • `AWS SQS` • `AWS CDK`
